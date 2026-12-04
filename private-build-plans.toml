@@ -1,34 +1,26 @@
-# Put your custom build plans here
-
-[buildPlans.IosevkaCustomSample]
-family = "Iosevka Custom Sample"
-spacing = "normal"
+[buildPlans.IosevkaRivals]
+family = "Iosevka Rivals"
+spacing = "quasi-proportional"
 serifs = "sans"
+noLigation = true
 noCvSs = true
 exportGlyphNames = false
 
-[buildPlans.IosevkaCustomSample.weights.Regular]
-shape = 400
+[buildPlans.IosevkaRivals.variants.design]
+zero = "slashed"
+
+[buildPlans.IosevkaRivals.weights.Regular]
+shape = 500
 menu = 400
 css = 400
 
-[buildPlans.IosevkaCustomSample.weights.Bold]
-shape = 700
-menu = 700
-css = 700
+[buildPlans.IosevkaRivals.widths.Normal]
+shape = 500
+menu = 5
+css = "normal"
 
-[buildPlans.IosevkaCustomSample.slopes.Upright]
+[buildPlans.IosevkaRivals.slopes.Upright]
 angle = 0
 shape = "upright"
 menu = "upright"
 css = "normal"
-
-[buildPlans.IosevkaCustomSample.slopes.Italic]
-angle = 9.4
-shape = "italic"
-menu = "italic"
-css = "italic"
-
-# To enable TTC building, uncomment the following section and write your collect plans
-# [collectPlans.IosevkaCustomSample]
-# from = ["IosevkaCustomSample"]
